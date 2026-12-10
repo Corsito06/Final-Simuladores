@@ -23,8 +23,8 @@ namespace SimuladorTrafico.Traffic
 
         private void Start()
         {
-            // Permite un primer spawn rápido al iniciar la simulación
-            _temporizador = ObtenerIntervaloSpawn();
+            // Arranca con un desfase aleatorio para que los spawners no disparen todos en el mismo frame
+            _temporizador = Random.Range(0f, ObtenerIntervaloSpawn());
         }
 
         private void Update()

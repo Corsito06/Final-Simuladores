@@ -2896,6 +2896,9 @@ MonoBehaviour:
   spawnPoint: {fileID: 0}
   vehiclePrefabs:
   - {fileID: 7150316123813539072, guid: 1466662304bb6064eb4be6ef0e2be17b, type: 3}
+  - {fileID: 7150316123813539072, guid: ac98318c51fe07945bac6e3e0c11f4b9, type: 3}
+  - {fileID: 7150316123813539072, guid: 06c473bf273f78742ae15050e10420d6, type: 3}
+  - {fileID: 7150316123813539072, guid: 7bc6b1b504af8094e99a576d5160e96d, type: 3}
   vehicleLayerMask:
     serializedVersion: 2
     m_Bits: 64
@@ -8032,6 +8035,9 @@ MonoBehaviour:
   spawnPoint: {fileID: 0}
   vehiclePrefabs:
   - {fileID: 7150316123813539072, guid: 1466662304bb6064eb4be6ef0e2be17b, type: 3}
+  - {fileID: 7150316123813539072, guid: ac98318c51fe07945bac6e3e0c11f4b9, type: 3}
+  - {fileID: 7150316123813539072, guid: 7bc6b1b504af8094e99a576d5160e96d, type: 3}
+  - {fileID: 7150316123813539072, guid: 06c473bf273f78742ae15050e10420d6, type: 3}
   vehicleLayerMask:
     serializedVersion: 2
     m_Bits: 64
@@ -8434,7 +8440,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -252.70001, y: -173.8435}
+  m_AnchoredPosition: {x: -252.7002, y: -173.8435}
   m_SizeDelta: {x: 492.59, y: 328.8563}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &253542158
@@ -45680,6 +45686,9 @@ MonoBehaviour:
   spawnPoint: {fileID: 0}
   vehiclePrefabs:
   - {fileID: 7150316123813539072, guid: 1466662304bb6064eb4be6ef0e2be17b, type: 3}
+  - {fileID: 7150316123813539072, guid: ac98318c51fe07945bac6e3e0c11f4b9, type: 3}
+  - {fileID: 7150316123813539072, guid: 06c473bf273f78742ae15050e10420d6, type: 3}
+  - {fileID: 7150316123813539072, guid: 7bc6b1b504af8094e99a576d5160e96d, type: 3}
   vehicleLayerMask:
     serializedVersion: 2
     m_Bits: 64
@@ -58502,6 +58511,9 @@ MonoBehaviour:
   spawnPoint: {fileID: 0}
   vehiclePrefabs:
   - {fileID: 7150316123813539072, guid: 1466662304bb6064eb4be6ef0e2be17b, type: 3}
+  - {fileID: 7150316123813539072, guid: ac98318c51fe07945bac6e3e0c11f4b9, type: 3}
+  - {fileID: 7150316123813539072, guid: 06c473bf273f78742ae15050e10420d6, type: 3}
+  - {fileID: 7150316123813539072, guid: 7bc6b1b504af8094e99a576d5160e96d, type: 3}
   vehicleLayerMask:
     serializedVersion: 2
     m_Bits: 64
@@ -59501,6 +59513,9 @@ MonoBehaviour:
   spawnPoint: {fileID: 0}
   vehiclePrefabs:
   - {fileID: 7150316123813539072, guid: 1466662304bb6064eb4be6ef0e2be17b, type: 3}
+  - {fileID: 7150316123813539072, guid: ac98318c51fe07945bac6e3e0c11f4b9, type: 3}
+  - {fileID: 7150316123813539072, guid: 06c473bf273f78742ae15050e10420d6, type: 3}
+  - {fileID: 7150316123813539072, guid: 7bc6b1b504af8094e99a576d5160e96d, type: 3}
   vehicleLayerMask:
     serializedVersion: 2
     m_Bits: 64
@@ -61867,6 +61882,9 @@ MonoBehaviour:
   spawnPoint: {fileID: 0}
   vehiclePrefabs:
   - {fileID: 7150316123813539072, guid: 1466662304bb6064eb4be6ef0e2be17b, type: 3}
+  - {fileID: 7150316123813539072, guid: ac98318c51fe07945bac6e3e0c11f4b9, type: 3}
+  - {fileID: 7150316123813539072, guid: 7bc6b1b504af8094e99a576d5160e96d, type: 3}
+  - {fileID: 7150316123813539072, guid: 06c473bf273f78742ae15050e10420d6, type: 3}
   vehicleLayerMask:
     serializedVersion: 2
     m_Bits: 64
@@ -65748,6 +65766,9 @@ MonoBehaviour:
   spawnPoint: {fileID: 0}
   vehiclePrefabs:
   - {fileID: 7150316123813539072, guid: 1466662304bb6064eb4be6ef0e2be17b, type: 3}
+  - {fileID: 7150316123813539072, guid: ac98318c51fe07945bac6e3e0c11f4b9, type: 3}
+  - {fileID: 7150316123813539072, guid: 7bc6b1b504af8094e99a576d5160e96d, type: 3}
+  - {fileID: 7150316123813539072, guid: 06c473bf273f78742ae15050e10420d6, type: 3}
   vehicleLayerMask:
     serializedVersion: 2
     m_Bits: 64
@@ -68227,6 +68248,9 @@ MonoBehaviour:
   spawnPoint: {fileID: 0}
   vehiclePrefabs:
   - {fileID: 7150316123813539072, guid: 1466662304bb6064eb4be6ef0e2be17b, type: 3}
+  - {fileID: 7150316123813539072, guid: ac98318c51fe07945bac6e3e0c11f4b9, type: 3}
+  - {fileID: 7150316123813539072, guid: 7bc6b1b504af8094e99a576d5160e96d, type: 3}
+  - {fileID: 7150316123813539072, guid: 06c473bf273f78742ae15050e10420d6, type: 3}
   vehicleLayerMask:
     serializedVersion: 2
     m_Bits: 64
